@@ -1,0 +1,6 @@
+# Core Game Requirements
+pygame-ce==2.4.0
+numpy==1.26.4
+
+# AI/ML Components -
+scikit-learn==1.5.0rc1  

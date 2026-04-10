@@ -1,0 +1,129 @@
+{
+  "raccoon": {
+    "q_table": {
+      "weapon": {
+        "dodge": 0,
+        "block": 0,
+        "counter": 0
+      },
+      "magic": {
+        "dodge": 0,
+        "block": 0,
+        "counter": 0
+      }
+    },
+    "attack_history": [],
+    "exploration_rate": 0.3
+  },
+  "bamboo": {
+    "q_table": {
+      "weapon": {
+        "dodge": 4.796594773496933,
+        "block": 2.745032834526858,
+        "counter": 2.4514110583269915
+      },
+      "magic": {
+        "dodge": 0.14213429243128003,
+        "block": 0.17505515561943202,
+        "counter": 0.6180424445766393
+      }
+    },
+    "attack_history": [
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon"
+    ],
+    "exploration_rate": 0.29257462593656247
+  },
+  "spirit": {
+    "q_table": {
+      "weapon": {
+        "dodge": 2.4528071279636734,
+        "block": 1.0936316606041336,
+        "counter": 0.11546359100000002
+      },
+      "magic": {
+        "dodge": 0,
+        "block": 0,
+        "counter": 0.08000000000000002
+      }
+    },
+    "attack_history": [
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon"
+    ],
+    "exploration_rate": 0.2970075
+  },
+  "squid": {
+    "q_table": {
+      "weapon": {
+        "dodge": 2.2995685419484477,
+        "block": 0.11952977501487193,
+        "counter": 1.0326031729279046
+      },
+      "magic": {
+        "dodge": 0,
+        "block": 0,
+        "counter": 0
+      }
+    },
+    "attack_history": [
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon",
+      "weapon"
+    ],
+    "exploration_rate": 0.29552246249999997
+  }
+}
